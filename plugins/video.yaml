@@ -1,0 +1,11 @@
+{
+"id":"video",
+"version":"0.1.0",
+"api_version":"kite/plugin/v1",
+"requires":">=0.1.0 <2.0.0",
+"license":"Apache-2.0",
+"inject":1,
+"loads":[],
+"hooks":["transform_html"],
+"settings":0
+}
